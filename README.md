@@ -1,4 +1,4 @@
-<h1 align="center">Senior Software Engineer | Full-stack Developer | Tech Enthusiast</h1>
+<h1 align="center">Data Engineering&Analytics</h1>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ipanda0221&label=Profile%20views&color=0e75b6&style=flat" alt="react-guru007" /> </p>
 
