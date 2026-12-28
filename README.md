@@ -1,9 +1,5 @@
 <h1 align="center">Data Engineering&Analytics</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ipanda0221&label=Profile%20views&color=0e75b6&style=flat" alt="react-guru007" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=react-guru007" alt="react-guru007" /></a> </p>
-
 - 🔭 I’m currently working on **developing a real-time web application using MQTT.**
 
 - 🌱 I’m currently learning **my knowledge and skills in MQTT and improving my expertise in real-time communication solutions.**
